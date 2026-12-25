@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2f546e1e-5b86-4ddd-8234-bf95b8f0eac1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/springboot-docker-demo/springboot-docker-demo/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/CommandPattern/src/main/java/com/example/demo/WithCommandPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/CommandPattern/src/main/java/com/example/demo/WithoutCommandPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/IteratorPattern/src/main/java/com/example/demo/Book.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/IteratorPattern/src/main/java/com/example/demo/BookCollectionV1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/IteratorPattern/src/main/java/com/example/demo/BookCollectionV2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/IteratorPattern/src/main/java/com/example/demo/BookCollectionV3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/IteratorPattern/src/main/java/com/example/demo/ClientV1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/IteratorPattern/src/main/java/com/example/demo/ClientV2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/IteratorPattern/src/main/java/com/example/demo/ClientV3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/MediatorPattern/src/main/java/com/example/demo/WithMediatorPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/MediatorPattern/src/main/java/com/example/demo/WithoutMediatorPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/MementoPattern/src/main/java/com/example/demo/MementoPattern/CareTaker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/MementoPattern/src/main/java/com/example/demo/MementoPattern/EditorMemento.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/MementoPattern/src/main/java/com/example/demo/MementoPattern/TextEditor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/MementoPattern/src/main/java/com/example/demo/MementoPattern/TextEditorMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/ObserverPattern/src/main/java/com/example/demo/ObserverPatternExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/ObserverPattern/src/main/java/com/example/demo/WithoutObserverPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/StatePattern/src/main/java/com/example/demo/problem/DirectionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/StatePattern/src/main/java/com/example/demo/problem/WithoutStatePattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/StatePattern/src/main/java/com/example/demo/solution/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/StatePattern/src/main/java/com/example/demo/solution/Cycling.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/StatePattern/src/main/java/com/example/demo/solution/DirectionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/StatePattern/src/main/java/com/example/demo/solution/Train.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/StatePattern/src/main/java/com/example/demo/solution/TransportationMode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/StatePattern/src/main/java/com/example/demo/solution/Walking.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/StatePattern/src/main/java/com/example/demo/solution/WithStatePattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/StrategyPattern/src/main/java/com/example/demo/StrategyPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/StrategyPattern/src/main/java/com/example/demo/WithoutStrategyPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/TemplateMethodPattern/src/main/java/com/example/demo/WithTemplatePattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/BehaviouralPatterns/BehaviouralPatterns/TemplateMethodPattern/src/main/java/com/example/demo/WithoutTemplateMethod.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/AbstractFactoryPattern/src/main/java/com/example/demo/problem/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/AbstractFactoryPattern/src/main/java/com/example/demo/solution/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/BuilderPattern/src/main/java/com/example/demo/problem/House.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/BuilderPattern/src/main/java/com/example/demo/problem/WithoutBuilderPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/BuilderPattern/src/main/java/com/example/demo/solution/House.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/BuilderPattern/src/main/java/com/example/demo/solution/WithBuilderPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/FactoryPattern/src/main/java/com/example/demo/problem/Bike.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/FactoryPattern/src/main/java/com/example/demo/problem/Bus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/FactoryPattern/src/main/java/com/example/demo/problem/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/FactoryPattern/src/main/java/com/example/demo/problem/Transport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/FactoryPattern/src/main/java/com/example/demo/problem/TransportService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/FactoryPattern/src/main/java/com/example/demo/solution/Bike.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/FactoryPattern/src/main/java/com/example/demo/solution/Bus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/FactoryPattern/src/main/java/com/example/demo/solution/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/FactoryPattern/src/main/java/com/example/demo/solution/Transport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/FactoryPattern/src/main/java/com/example/demo/solution/TransportFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/FactoryPattern/src/main/java/com/example/demo/solution/TransportService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/PrototypePattern/src/main/java/com/example/demo/problem/GameBoard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/PrototypePattern/src/main/java/com/example/demo/problem/GameClientWithoutPrototype.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/PrototypePattern/src/main/java/com/example/demo/problem/GamePiece.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/PrototypePattern/src/main/java/com/example/demo/solution/GameBoard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/PrototypePattern/src/main/java/com/example/demo/solution/GameClientWithPrototype.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/PrototypePattern/src/main/java/com/example/demo/solution/GamePiece.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/PrototypePattern/src/main/java/com/example/demo/solution/Prototype.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/SingletonPattern/src/main/java/com/example/demo/problem/AppSettings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/SingletonPattern/src/main/java/com/example/demo/problem/WithoutSingletonPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/SingletonPattern/src/main/java/com/example/demo/solution/AppSettings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/CreationalPatterns/SingletonPattern/src/main/java/com/example/demo/solution/SingletonPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V1/Client.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V1/Driver.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V1/Passenger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V1/RideSharingAppService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V1/Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V2/Bike.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V2/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V2/Client.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V2/Driver.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V2/FareStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V2/Location.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V2/Passenger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V2/Ride.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V2/RideMatchingSystem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V2/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/LLDProject/RideSharingApp/RideSharingApp/src/main/java/com/example/demo/V2/Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/DependencyInversionPrinciple/src/main/java/com/example/demo/BadCode/EmailService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/DependencyInversionPrinciple/src/main/java/com/example/demo/BadCode/NotificationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/DependencyInversionPrinciple/src/main/java/com/example/demo/BadCode/SMSService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/DependencyInversionPrinciple/src/main/java/com/example/demo/GoodCode/EmailService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/DependencyInversionPrinciple/src/main/java/com/example/demo/GoodCode/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/DependencyInversionPrinciple/src/main/java/com/example/demo/GoodCode/NotificationChannel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/DependencyInversionPrinciple/src/main/java/com/example/demo/GoodCode/NotificationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/DependencyInversionPrinciple/src/main/java/com/example/demo/GoodCode/SMSService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/InterfaceSegregationPrinciple/src/main/java/com/example/demo/BadCode/Document.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/InterfaceSegregationPrinciple/src/main/java/com/example/demo/BadCode/Machine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/InterfaceSegregationPrinciple/src/main/java/com/example/demo/BadCode/MultipurposeMachine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/InterfaceSegregationPrinciple/src/main/java/com/example/demo/BadCode/SimplePrinter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/InterfaceSegregationPrinciple/src/main/java/com/example/demo/GoodCode/Copier.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/InterfaceSegregationPrinciple/src/main/java/com/example/demo/GoodCode/MultipurposeMachine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/InterfaceSegregationPrinciple/src/main/java/com/example/demo/GoodCode/Printer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/InterfaceSegregationPrinciple/src/main/java/com/example/demo/GoodCode/Scanner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/InterfaceSegregationPrinciple/src/main/java/com/example/demo/GoodCode/SimplePrinter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/LiskovSubstitutionPrinciple/src/main/java/com/example/demo/BadCode/File.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/LiskovSubstitutionPrinciple/src/main/java/com/example/demo/BadCode/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/LiskovSubstitutionPrinciple/src/main/java/com/example/demo/BadCode/ReadOnlyFile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/LiskovSubstitutionPrinciple/src/main/java/com/example/demo/GoodCode/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/LiskovSubstitutionPrinciple/src/main/java/com/example/demo/GoodCode/ReadOnlyFile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/LiskovSubstitutionPrinciple/src/main/java/com/example/demo/GoodCode/Readable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/LiskovSubstitutionPrinciple/src/main/java/com/example/demo/GoodCode/ReadableFile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/LiskovSubstitutionPrinciple/src/main/java/com/example/demo/GoodCode/Writable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/LiskovSubstitutionPrinciple/src/main/java/com/example/demo/GoodCode/WritableFile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/OpenClosedPrinciple/src/main/java/com/example/demo/BadCode/PaymentProcessor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/OpenClosedPrinciple/src/main/java/com/example/demo/GoodCode/CreditCard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/OpenClosedPrinciple/src/main/java/com/example/demo/GoodCode/DebitCard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/OpenClosedPrinciple/src/main/java/com/example/demo/GoodCode/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/OpenClosedPrinciple/src/main/java/com/example/demo/GoodCode/PaymentMethod.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/OpenClosedPrinciple/src/main/java/com/example/demo/GoodCode/PaymentProcessor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/OpenClosedPrinciple/src/main/java/com/example/demo/GoodCode/Paypal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/OpenClosedPrinciple/src/main/java/com/example/demo/GoodCode/UPI.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/SingleResponsibilityPrinciple/src/main/java/com/example/demo/BadCode/Invoice.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/SingleResponsibilityPrinciple/src/main/java/com/example/demo/GoodCode/EmailService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/SingleResponsibilityPrinciple/src/main/java/com/example/demo/GoodCode/Invoice.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/SOLIDPrinciples/SOLIDPrinciples/SingleResponsibilityPrinciple/src/main/java/com/example/demo/GoodCode/InvoiceRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/AdapterPattern/src/main/java/com/example/demo/Client.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/AdapterPattern/src/main/java/com/example/demo/EmailNotificationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/AdapterPattern/src/main/java/com/example/demo/NotificationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/AdapterPattern/src/main/java/com/example/demo/SendGridAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/AdapterPattern/src/main/java/com/example/demo/SendGridService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/CompositePattern/src/main/java/com/example/demo/Problem/File.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/CompositePattern/src/main/java/com/example/demo/Problem/FileSystemApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/CompositePattern/src/main/java/com/example/demo/Problem/Folder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/CompositePattern/src/main/java/com/example/demo/Solution/File.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/CompositePattern/src/main/java/com/example/demo/Solution/FileSystemApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/CompositePattern/src/main/java/com/example/demo/Solution/FileSystemComponent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/CompositePattern/src/main/java/com/example/demo/Solution/Folder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/DecoratorPattern/src/main/java/com/example/demo/Problem/BasicPizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/DecoratorPattern/src/main/java/com/example/demo/Problem/CheeseOlivePizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/DecoratorPattern/src/main/java/com/example/demo/Problem/CheesePizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/DecoratorPattern/src/main/java/com/example/demo/Problem/Pizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/DecoratorPattern/src/main/java/com/example/demo/Problem/PizzaApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/DecoratorPattern/src/main/java/com/example/demo/Solution/BasicPizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/DecoratorPattern/src/main/java/com/example/demo/Solution/CheeseDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/DecoratorPattern/src/main/java/com/example/demo/Solution/MushroomDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/DecoratorPattern/src/main/java/com/example/demo/Solution/OliveDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/DecoratorPattern/src/main/java/com/example/demo/Solution/Pizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/DecoratorPattern/src/main/java/com/example/demo/Solution/PizzaApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/DecoratorPattern/src/main/java/com/example/demo/Solution/PizzaDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FacadePattern/src/main/java/com/example/demo/Problem/Client.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FacadePattern/src/main/java/com/example/demo/Problem/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FacadePattern/src/main/java/com/example/demo/Problem/PaymentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FacadePattern/src/main/java/com/example/demo/Problem/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FacadePattern/src/main/java/com/example/demo/Solution/APIGateway.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FacadePattern/src/main/java/com/example/demo/Solution/Client.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FacadePattern/src/main/java/com/example/demo/Solution/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FacadePattern/src/main/java/com/example/demo/Solution/PaymentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FacadePattern/src/main/java/com/example/demo/Solution/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FlyWeightPattern/src/main/java/com/example/demo/Problem/Bullet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FlyWeightPattern/src/main/java/com/example/demo/Problem/Game.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FlyWeightPattern/src/main/java/com/example/demo/Solution/Bullet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FlyWeightPattern/src/main/java/com/example/demo/Solution/BulletType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FlyWeightPattern/src/main/java/com/example/demo/Solution/BulletTypeFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/FlyWeightPattern/src/main/java/com/example/demo/Solution/Game.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/ProxyPattern/src/main/java/com/example/demo/Problem/Client.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/ProxyPattern/src/main/java/com/example/demo/Problem/Image.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/ProxyPattern/src/main/java/com/example/demo/Problem/RealImage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/ProxyPattern/src/main/java/com/example/demo/Solution/Client.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/ProxyPattern/src/main/java/com/example/demo/Solution/Image.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/ProxyPattern/src/main/java/com/example/demo/Solution/ProxyImage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/StructuralPatterns/StructuralPatterns/ProxyPattern/src/main/java/com/example/demo/Solution/RealImage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/UML/UML/src/main/java/com/example/demo/AggregationExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/UML/UML/src/main/java/com/example/demo/AssociationExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/UML/UML/src/main/java/com/example/demo/CompositionExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/UML/UML/src/main/java/com/example/demo/DependencyExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/UML/UML/src/main/java/com/example/demo/InheritanceExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/UML/UML/src/main/java/com/example/demo/RealizationExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/basics/oops/oops/src/main/java/com/example/demo/Client.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/basics/oops/oops/src/main/java/com/example/demo/CreditCard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/basics/oops/oops/src/main/java/com/example/demo/DebitCard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/basics/oops/oops/src/main/java/com/example/demo/PaymentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/basics/oops/oops/src/main/java/com/example/demo/UPI.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Low Level System Design, Design Patterns &amp; SOLID Principles/basics/oops/oops/src/main/java/com/example/demo/Wallet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/entity/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/entity/Order.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/entity/OrderItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/entity/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/entity/ProductCategory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/entity/Role.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/repository/AddressRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/repository/OrderRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/repository/ProductCategoryRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/repository/ProductRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/repository/RoleRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/main/java/com/example/demo/repository/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/test/java/com/example/demo/JPQLQueriesTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/test/java/com/example/demo/ManyToManyBidirectionalTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/test/java/com/example/demo/ManyToManyUnidirectionalTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/test/java/com/example/demo/NamedQueriesTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/test/java/com/example/demo/NativeSqlQueriesTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/test/java/com/example/demo/OneToManyMappingTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/test/java/com/example/demo/OneToOneBidirectionalMappingTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/test/java/com/example/demo/OneToOneUnidirectionalMappingTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/test/java/com/example/demo/PaginationAndSortingTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/test/java/com/example/demo/ProductCategoryRepositoryTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/test/java/com/example/demo/ProductRepositoryTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/spring-data-jpa-course/src/test/java/com/example/demo/QueryMethodsTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-search-rest-api/src/main/java/com/example/demo/controller/ProductController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-search-rest-api/src/main/java/com/example/demo/entity/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-search-rest-api/src/main/java/com/example/demo/repository/ProductRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-search-rest-api/src/main/java/com/example/demo/service/ProductService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-search-rest-api/src/main/java/com/example/demo/service/impl/ProductServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-transaction-demo/src/main/java/com/example/demo/controller/OrderController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-transaction-demo/src/main/java/com/example/demo/dto/OrderRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-transaction-demo/src/main/java/com/example/demo/dto/OrderResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-transaction-demo/src/main/java/com/example/demo/entity/Order.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-transaction-demo/src/main/java/com/example/demo/entity/Payment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-transaction-demo/src/main/java/com/example/demo/exception/PaymentException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-transaction-demo/src/main/java/com/example/demo/repository/OrderRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-transaction-demo/src/main/java/com/example/demo/repository/PaymentRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-transaction-demo/src/main/java/com/example/demo/service/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Master Spring Data JPA with Hibernate E-Commerce Project/springboot-transaction-demo/src/main/java/com/example/demo/service/impl/OrderServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/config/SpringSecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/controller/AdminController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/controller/AuthController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/controller/WelcomeController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/dto/JwtAuthResponseDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/dto/LoginDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/dto/RegisterDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/entity/Role.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/exception/CustomAccessDeniedHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/exception/CustomAuthenticationEntryPoint.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/exception/EmailAlreadyExistsException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/exception/ErrorDetails.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/exception/ErrorResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/exception/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/repository/RoleRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/repository/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/security/CustomUserDetailsService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/security/JwtAuthenticationEntryPoint.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/security/JwtAuthenticationFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/security/JwtTokenProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/security/PasswordEncoder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/service/AuthService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Spring Security 7 Framework/spring-security-tutorial/SpringSecurityTutorial/src/main/java/com/example/demo/service/impl/AuthServiceImpl.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../../" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3GGfI2xrXmqqcM3rwR3oUQUvZOh" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2f546e1e-5b86-4ddd-8234-bf95b8f0eac1" name="Changes" comment="" />
+      <created>1783602743520</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783602743520</updated>
+    </task>
+    <servers />
+  </component>
+</project>
